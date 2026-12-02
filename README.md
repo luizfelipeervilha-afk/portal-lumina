@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="logo.svg" alt="Logo Portal Lumina" width="85" height="85" />
   <h1>Portal Lumina</h1>
   <p><strong>Conscientização sobre a Depressão, Empatia e Saúde Mental</strong></p>
 
